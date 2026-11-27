@@ -141,6 +141,10 @@ separator puts a real tuba, and `tools/coverage.py` reports line coverage from a
                           fit/ (the fitting tools behind docs/PHYSICS.md)
     features/             Gherkin scenarios mapped to tests
 
+## See also
+
+The sibling CLAP instruments: [FUZZBOI](https://github.com/andrewfader/fuzzboi) (psychedelic sound machine), [BONKR](https://github.com/andrewfader/bonkr) (drums and percussion from their physics) and [SCHRODR](https://github.com/andrewfader/schrodr) (keyboard instruments from their physics).
+
 ## Licence
 
 See [LICENSE](LICENSE) (source-available) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
